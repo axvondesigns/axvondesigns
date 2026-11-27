@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Dream Big Oversized T-Shirt",
+    "description": "An easy-fitting favorite with room to move.",
+    "price": 799,
+    "tag": "Bestseller",
+    "image": "images/products/dream-big-tee.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Explore Graphic T-Shirt",
+    "description": "A little art for wherever the day takes you.",
+    "price": 899,
+    "tag": "Made to stand out",
+    "image": "images/products/explore-graphic-tee.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Premium AV Hoodie",
+    "description": "Your new go-to layer for slower days and late nights.",
+    "price": 1499,
+    "tag": "Everyday essential",
+    "image": "images/products/premium-av-hoodie.jpg"
+  }
+]

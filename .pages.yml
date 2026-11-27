@@ -1,0 +1,39 @@
+media:
+  input: images/products
+  output: images/products
+  rename: safe
+  extensions: [jpg, jpeg, png, webp]
+
+content:
+  - name: products
+    label: Products
+    type: file
+    path: data/products.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        label: Product ID
+        type: number
+        required: true
+      - name: name
+        label: Product name
+        type: string
+        required: true
+      - name: description
+        label: Description
+        type: text
+        required: true
+      - name: price
+        label: Price in rupees
+        type: number
+        required: true
+      - name: tag
+        label: Product label
+        type: string
+      - name: image
+        label: Product photo
+        type: image
+        required: true
+        options:
+          path: images/products
